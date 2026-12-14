@@ -11,7 +11,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-R-D-Innovation-Platform?style=flat-square&logo=github" alt="GitHub Stars" />
+<img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-R-D-Innovation-Platform?style=flat-square&logo=github" alt="GitHub_Stars" />
 <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-R-D-Innovation-Platform?style=flat-square&logo=github" alt="GitHub Forks" />
 <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-R-D-Innovation-Platform?style=flat-square" alt="License" />
 <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-R-D-Innovation-Platform?style=flat-square" alt="Last Commit" />
@@ -67,7 +67,7 @@ The **Innovation Management Software market** is estimated at **$1.2–1.8 billi
 
 ## Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description | License | Best For |
+| Project | ⭐ GitHub_Stars | Description | License | Best For |
 |---------|---------|-------------|---------|----------|
 | **[Ignite](https://github.com/sarathfrancis90/ignite)** | [![GitHub Repo stars](https://img.shields.io/github/stars/sarathfrancis90/ignite?style=social)](https://github.com/sarathfrancis90/ignite/stargazers) | Open-source innovation management platform (AGPLv3) explicitly positioned as a **comprehensive alternative to HYPE Enterprise**. Features: Campaign Management, Idea Engine, Evaluation Engine, Partner Engagement, Strategy Building, Project Management (phase-gate), AI-Powered (optional). Stack: Next.js 14, TypeScript, tRPC, PostgreSQL 15 + Prisma, Redis + BullMQ, Auth.js v5, Socket.io. Deploy: Docker + Cloud Run. | AGPLv3 | Organizations wanting a self-hosted HYPE alternative with full campaign-to-project lifecycle. |
 | **[InnoVerse (openkfw)](https://github.com/openkfw/innoverse)** | [![GitHub Repo stars](https://img.shields.io/github/stars/openkfw/innoverse?style=social)](https://github.com/openkfw/innoverse/stargazers) | Corporate innovation collaboration platform (GPL) from KfW focused on **discovery and community** rather than formal idea evaluation. Features: discovering innovative projects, following internal news/announcements, events, commenting. Explicitly not a full innovation management suite—provides a collaboration space around innovation initiatives. Docker-based quickstart. | GPL | Corporate innovation community & discovery, not campaign management. |
@@ -77,7 +77,7 @@ The **Innovation Management Software market** is estimated at **$1.2–1.8 billi
 | **[Lathe](https://github.com/lathe-tools/lathe)** | [![GitHub Repo stars](https://img.shields.io/github/stars/lathe-tools/lathe?style=social)](https://github.com/lathe-tools/lathe/stargazers) | Model-free pipeline (MIT) that turns **cited pain signals** into scored, evidence-backed project ideas. Every idea card requires verbatim citations from real sources. Deterministic weighted rubric scores cards. WIP limit of one card in BUILD. Scope: individual/small-team ideation, not organizational campaigns. No network calls in core. | MIT | Individual/small-team evidence-backed ideation workflow. |
 | **[metapet](https://github.com/metapet/metapet)** | [![GitHub Repo stars](https://img.shields.io/github/stars/metapet/metapet?style=social)](https://github.com/metapet/metapet/stargazers) | Command-line tool (MIT) for keeping side-project ideas as Markdown files with YAML frontmatter, staged through seed → sketch → spec → building → shipped/shelved. `pet next` ranks ideas by excitement + impact ÷ effort. Git sync supported. Scope: personal idea triage, not team collaboration. | MIT | Personal idea triage & staged development tracking. |
 
-*Sorted by GitHub stars (descending). Star counts fetched live via badges.*
+*Sorted by GitHub_Stars (descending). Stars_Counts fetched live via badges.*
 
 
 ### Additional Strong Open-Source Options
