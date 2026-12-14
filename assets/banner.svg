@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Awesome R&D Innovation Platform - Curated list of SaaS and Open-Source innovation management tools">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Awesome R&amp;D Innovation Platform - Curated list of SaaS and Open-Source innovation management tools">
   <defs>
     <!-- Gradient for background -->
     <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -60,6 +60,12 @@
     <pattern id="hexPattern" width="60" height="52" patternUnits="userSpaceOnUse">
       <path d="M30,0 L60,13 L60,39 L30,52 L0,39 L0,13 Z" fill="none" stroke="rgba(163,113,247,0.02)" stroke-width="0.5"/>
     </pattern>
+    
+    <!-- Vignette gradient -->
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:0"/>
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:0.3"/>
+    </radialGradient>
   </defs>
   
   <!-- Background -->
@@ -260,10 +266,4 @@
   
   <!-- Subtle vignette overlay -->
   <rect width="1200" height="300" fill="url(#vignette)" pointer-events="none"/>
-  <defs>
-    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
-      <stop offset="0%" style="stop-color:transparent;stop-opacity:0"/>
-      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:0.3"/>
-    </radialGradient>
-  </defs>
 </svg>
